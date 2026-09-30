@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zh.xn--civ2b-0p2iho507h0q2g.com/sitemap.xml
